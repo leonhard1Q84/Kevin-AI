@@ -1,0 +1,5 @@
+{
+  "name": "Car Rental Online Check-in",
+  "description": "A web application for car rental customers to perform online check-in, upload identification documents, and manage their booking details to expedite the pickup process.",
+  "requestFramePermissions": []
+}
